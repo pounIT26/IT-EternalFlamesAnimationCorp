@@ -1,7 +1,3 @@
-
-Readme · MD
-Copy
-
 # IT-EternalFlamesAnimationCorp
 
 ## Simulated Global AD Infrastructure & AWS Integration
